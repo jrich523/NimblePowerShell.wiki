@@ -1,4 +1,7 @@
 Welcome to the NimblePowerShell wiki!
 
-[] test
-[x]what
+- [ ] a task list item
+- [ ] list syntax required
+- [ ] normal **formatting**, @mentions, #1234 refs
+- [ ] incomplete
+- [x] completed
